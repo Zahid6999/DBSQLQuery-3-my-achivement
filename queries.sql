@@ -1,5 +1,5 @@
 
--- query-1
+-- Query 1
 SELECT
   b.id AS booking_id,
   u.name AS attendee_name,
@@ -16,7 +16,7 @@ ORDER BY
   booking_id ASC;
 
 
-  -- query-2 --
+  -- Query 2
 SELECT
   events.id AS event_id,
   events.title AS title,
@@ -35,7 +35,7 @@ WHERE
 ORDER BY
   events.id;
 
-  -- query-3
+  -- Query 3
 SELECT
   events.id AS event_id,
   events.title AS title,
@@ -53,7 +53,7 @@ ORDER BY
 
 
 
--- query-4
+-- Query 4
 SELECT
   events.id AS event_id,
   events.title AS title,
