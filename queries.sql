@@ -215,7 +215,7 @@ VALUES
   (15, 107, 1, 1, 600.00, 'confirmed');
 
 
-------- query-1-------
+-- query-1
 SELECT
   b.id AS booking_id,
   u.name AS attendee_name,
@@ -229,7 +229,7 @@ FROM
   INNER JOIN bookings AS b ON b.event_id = e.id
   INNER JOIN users AS u ON u.id = b.attendee_id
 ORDER BY
-  booking_id ASC
+  booking_id ASC;
 
 
   -- query-2 --
@@ -249,9 +249,9 @@ WHERE
       events.id = bookings.event_id
   )
 ORDER BY
-  events.id
+  events.id;
 
-  -- query-3---
+  -- query-3
 SELECT
   events.id AS event_id,
   events.title AS title,
@@ -269,7 +269,7 @@ ORDER BY
 
 
 
--- query-4--
+-- query-4
 SELECT
   events.id AS event_id,
   events.title AS title,
