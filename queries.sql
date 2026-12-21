@@ -251,3 +251,18 @@ WHERE
 ORDER BY
   events.id
 
+  -- query-3---
+SELECT
+  events.id AS event_id,
+  events.title AS title,
+  events.available_seats AS available_seats,
+  events.price AS price
+FROM
+  events
+WHERE
+  events.available_seats >= 1
+  AND events.category = 'tech'
+  AND events.date >= '2027-02-01 09:00:00+06'
+ORDER BY
+  events.date ASC,
+  events.id ASC;
