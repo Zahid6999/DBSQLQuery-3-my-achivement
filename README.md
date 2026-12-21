@@ -6,7 +6,7 @@ EventHive is a simple event booking system. Organizers create events and users b
 
 - ERD: https://drawsql.app/teams/zahid6999/diagrams/eventhivedatabasetabledesign
 - Viva video: https://drive.google.com/drive/folders/1EGwukbmn-0AMr3kQgg44uoYiUQ9-0qLR?usp=sharing
-- Github :  GitHub repository: https://github.com/Zahid6999/DatabaseSQL-EventHive-Assignment-3
+
 
 
 ## Files
