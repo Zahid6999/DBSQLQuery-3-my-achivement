@@ -266,3 +266,26 @@ WHERE
 ORDER BY
   events.date ASC,
   events.id ASC;
+
+
+
+-- query-4--
+SELECT
+  events.id AS event_id,
+  events.title AS title,
+  count(*) AS confirmed_bookings,
+  sum(bookings.tickets_booked) AS tickets_sold,
+  sum(bookings.total_price) AS revenue
+FROM
+  events
+  JOIN bookings ON events.id = bookings.event_id
+WHERE
+  bookings.status = 'confirmed'
+GROUP BY
+  events.id,
+  events.title
+HAVING
+  count(*) > 2
+ORDER BY
+  revenue DESC,
+  events.id ASC;
