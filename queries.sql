@@ -230,3 +230,24 @@ FROM
   INNER JOIN users AS u ON u.id = b.attendee_id
 ORDER BY
   booking_id ASC
+
+
+  -- query-2 --
+SELECT
+  events.id AS event_id,
+  events.title AS title,
+  events.category category
+FROM
+  events
+WHERE
+  NOT EXISTS (
+    SELECT
+      *
+    FROM
+      bookings
+    WHERE
+      events.id = bookings.event_id
+  )
+ORDER BY
+  events.id
+
